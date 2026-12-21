@@ -14,3 +14,12 @@ Komplettera denna del med instruktioner för dina egna skript och playbooks unde
 Kör kommandon från projektets rotkatalog om inget annat anges.
 
 Publicera aldrig autentiseringsuppgifter, känslig information eller verkliga personuppgifter.
+
+##############################################################################################################
+
+## Log analysis
+
+Run from the project root:
+	bash scripts/analyze-demo.sh
+
+The report is saved in reports/demo-errors.txt
